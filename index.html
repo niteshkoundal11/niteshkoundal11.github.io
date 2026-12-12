@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitesh Koundal | AI Workflow Automation & Prompt Engineering</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --border: #222d40;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --tag-bg: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 48px 0 80px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 36px;
+      margin-bottom: 44px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 2.3rem; line-height: 1.2; margin-bottom: 12px; }
+    .subtitle { font-size: 1.1rem; color: var(--muted); max-width: 680px; margin-bottom: 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #06101c; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    h2 { font-size: 1.4rem; margin-bottom: 20px; color: #f8fafc; }
+    section { margin-bottom: 52px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { font-size: 1.12rem; margin-bottom: 8px; color: #f1f5f9; }
+    .card p { font-size: 0.94rem; color: var(--muted); margin-bottom: 16px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .tag {
+      background: var(--tag-bg);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .card-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .card-link:hover { text-decoration: underline; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .step {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .step-num { color: var(--accent); font-weight: 700; font-size: 0.85rem; margin-bottom: 4px; }
+    .step h4 { margin-bottom: 6px; font-size: 1rem; }
+    .step p { color: var(--muted); font-size: 0.9rem; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Available for Freelance Projects</div>
+      <h1>Nitesh Koundal</h1>
+      <p class="subtitle">
+        AI Workflow Automation &amp; Prompt Engineering Specialist. I build reliable Make, Zapier, and Google Gemini / OpenAI pipelines that reduce repetitive manual work and turn messy inputs into structured, ready-to-use data.
+      </p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Demo Workflows</a>
+        <a href="https://www.fiverr.com/niteshkoundal11" target="_blank" rel="noopener" class="btn btn-secondary">Hire on Fiverr</a>
+        <a href="https://github.com/niteshkoundal11" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+      </div>
+    </header>
+
+    <section id="projects">
+      <h2>Featured Automation Demos</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>1. AI Lead Intake &amp; Auto-Draft Pipeline</h3>
+            <p>
+              Captures incoming form or email inquiries, classifies intent and urgency using Google Gemini API with strict JSON output, logs clean fields to Google Sheets, and drafts a tailored reply.
+            </p>
+            <div class="tags">
+              <span class="tag">Make</span>
+              <span class="tag">Gemini API</span>
+              <span class="tag">JSON Schema</span>
+              <span class="tag">Google Sheets</span>
+            </div>
+          </div>
+          <a href="#" class="card-link">Watch 60s Loom Demo &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>2. Unstructured Text to Clean Spreadsheet</h3>
+            <p>
+              Extracts names, dates, action items, and budget figures from raw meeting notes or customer messages using few-shot prompt chains with automated error-handling fallbacks.
+            </p>
+            <div class="tags">
+              <span class="tag">Prompt Chaining</span>
+              <span class="tag">OpenAI / Gemini</span>
+              <span class="tag">Data Extraction</span>
+            </div>
+          </div>
+          <a href="#" class="card-link">Watch 60s Loom Demo &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>3. Content Repurposing Workflow</h3>
+            <p>
+              Turns a single rough draft or article link into a structured summary, LinkedIn post, and short-form script using a multi-step critique-and-format prompt pipeline.
+            </p>
+            <div class="tags">
+              <span class="tag">Make</span>
+              <span class="tag">Few-Shot Prompting</span>
+              <span class="tag">Webhooks</span>
+            </div>
+          </div>
+          <a href="#" class="card-link">Watch 60s Loom Demo &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>How I Build</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01 / MAP</div>
+          <h4>Audit &amp; Workflow Design</h4>
+          <p>Define exact triggers, inputs, and expected JSON or spreadsheet outputs before building.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02 / BUILD</div>
+          <h4>Structured Prompts &amp; Logic</h4>
+          <p>Engineer reliable prompts and fallback branches so edge cases do not break your pipeline.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03 / HANDOFF</div>
+          <h4>Testing &amp; Loom Walkthrough</h4>
+          <p>Deliver a tested scenario on your own accounts plus a short video guide so you stay in control.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Stack</h2>
+      <div class="tags">
+        <span class="tag">Make (Integromat)</span>
+        <span class="tag">Google AI Studio / Gemini API</span>
+        <span class="tag">OpenAI API</span>
+        <span class="tag">Prompt Engineering</span>
+        <span class="tag">Structured JSON Outputs</span>
+        <span class="tag">Zapier</span>
+        <span class="tag">Python</span>
+        <span class="tag">REST APIs &amp; Webhooks</span>
+        <span class="tag">Google Sheets &amp; Notion</span>
+      </div>
+    </section>
+
+    <footer>
+      <span>Nitesh Koundal &bull; B.Tech Mechanical Engineering, NIT Hamirpur</span>
+      <span><a href="https://github.com/niteshkoundal11" target="_blank" rel="noopener">@niteshkoundal11</a></span>
+    </footer>
+  </div>
+</body>
+</html>
